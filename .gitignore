@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+
+# Never commit real payloads, passwords, or sensitive images
+.env
+*.key
+secret*
+out/
+*.stego.png
